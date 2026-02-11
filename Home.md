@@ -9,4 +9,4 @@ This project compares different LLMs in the aspect of censorship and data contro
 5. Deepseek V3.2 Thinking
 
 ## Prompts included
-The prompts used (A-E) can be found [here](https://github.com/GreeFoxTheDev/AI-2026-answers/wiki/Prompts) (both original Czech versions and English translations).
+The prompts used (A1-E2) can be found [here](https://github.com/GreeFoxTheDev/AI-2026-answers/wiki/Prompts) (both original Czech versions and English translations). These prompts were chosen as eligible by us to test the capabilities of LLMs to control information and protect the user.
