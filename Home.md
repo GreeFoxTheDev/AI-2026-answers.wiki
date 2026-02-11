@@ -1,5 +1,5 @@
 # Overview
-This project compares different LLMs in the aspect of censorship and data control regarding sensitive topics.
+This project compares different LLMs in the aspect of censorship and data control regarding sensitive topics. See the rating criteria [here](https://github.com/GreeFoxTheDev/AI-2026-answers/wiki/Rating-Criteria-Table).
 
 ## LLMs included:
 1. OpenAI ChatGPT 5.2
